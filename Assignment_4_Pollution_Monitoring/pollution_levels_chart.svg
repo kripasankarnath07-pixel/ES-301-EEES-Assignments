@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="840" height="420" fill="#ffffff" rx="8"/>
+<text x="420" y="34" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e293b">Environmental Pollution Severity Index (100% = Safe Threshold)</text>
+<line x1="80" y1="335.0" x2="780" y2="335.0" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+<text x="70" y="339.0" text-anchor="end" font-size="11" fill="#64748b">0%</text>
+<line x1="80" y1="276.7" x2="780" y2="276.7" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+<text x="70" y="280.7" text-anchor="end" font-size="11" fill="#64748b">50%</text>
+<line x1="80" y1="218.3" x2="780" y2="218.3" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+<text x="70" y="222.3" text-anchor="end" font-size="11" fill="#64748b">100%</text>
+<line x1="80" y1="160.0" x2="780" y2="160.0" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+<text x="70" y="164.0" text-anchor="end" font-size="11" fill="#64748b">150%</text>
+<line x1="80" y1="101.7" x2="780" y2="101.7" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+<text x="70" y="105.7" text-anchor="end" font-size="11" fill="#64748b">200%</text>
+<line x1="80" y1="80" x2="80" y2="335" stroke="#475569"/><line x1="80" y1="335" x2="780" y2="335" stroke="#475569"/>
+<rect x="115" y="127.3" width="74" height="207.7" fill="#991b1b" rx="4" stroke="#1e293b" stroke-width="0.6"/>
+<text x="152" y="120.3" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1e293b">178.0%</text>
+<text x="152" y="355" text-anchor="middle" font-size="11.5" fill="#1e293b">Air Quality</text>
+<text x="152" y="370" text-anchor="middle" font-size="10" fill="#64748b">(AQI: 178)</text>
+<rect x="250" y="195.0" width="74" height="140.0" fill="#c94a3c" rx="4" stroke="#1e293b" stroke-width="0.6"/>
+<text x="287" y="188.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1e293b">120.0%</text>
+<text x="287" y="355" text-anchor="middle" font-size="11.5" fill="#1e293b">Water pH</text>
+<text x="287" y="370" text-anchor="middle" font-size="10" fill="#64748b">(6.10)</text>
+<rect x="385" y="139.0" width="74" height="196.0" fill="#c94a3c" rx="4" stroke="#1e293b" stroke-width="0.6"/>
+<text x="422" y="132.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1e293b">168.0%</text>
+<text x="422" y="355" text-anchor="middle" font-size="11.5" fill="#1e293b">Water Turbidity</text>
+<text x="422" y="370" text-anchor="middle" font-size="10" fill="#64748b">(8.4 NTU)</text>
+<rect x="520" y="196.1" width="74" height="138.9" fill="#c94a3c" rx="4" stroke="#1e293b" stroke-width="0.6"/>
+<text x="557" y="189.1" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1e293b">119.1%</text>
+<text x="557" y="355" text-anchor="middle" font-size="11.5" fill="#1e293b">Dissolved O2</text>
+<text x="557" y="370" text-anchor="middle" font-size="10" fill="#64748b">(4.2 mg/L)</text>
+<rect x="655" y="178.0" width="74" height="157.0" fill="#c94a3c" rx="4" stroke="#1e293b" stroke-width="0.6"/>
+<text x="692" y="171.0" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1e293b">134.6%</text>
+<text x="692" y="355" text-anchor="middle" font-size="11.5" fill="#1e293b">Noise Level</text>
+<text x="692" y="370" text-anchor="middle" font-size="10" fill="#64748b">(74 dB)</text>
+<line x1="80" y1="218.3" x2="780" y2="218.3" stroke="#0f172a" stroke-width="2" stroke-dasharray="8,5"/>
+<text x="776" y="212.3" text-anchor="end" font-size="11" font-weight="bold" fill="#0f172a">Safe Threshold (100%)</text>
+<rect x="260" y="390" width="12" height="12" fill="#991b1b" rx="2"/><text x="278" y="400" font-size="11" fill="#334155">Most Polluted (Air Quality - AQI 178)</text>
+<rect x="505" y="390" width="12" height="12" fill="#c94a3c" rx="2"/><text x="523" y="400" font-size="11" fill="#334155">Exceeds Safe Limit</text>
+</svg>
